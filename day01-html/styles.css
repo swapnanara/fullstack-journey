@@ -1,3 +1,10 @@
+/* Define CSS variables for accent color and border color */
+:root {
+  --accent-color: #1a5fb4;
+  --border-color: #ddd;
+}
+
+/* Global styles */
 body {
   font-family: system-ui, sans-serif;
   line-height: 1.6;
@@ -8,38 +15,138 @@ body {
   background-color: #fafafa;
 }
 
+/* Header styles */
 h1 {
-    font-size: 2rem;
-    margin-bottom: 0.25rem;
+  font-size: 2rem;
+  margin-bottom: 0.25rem;
 }
 
 h2 {
-    font-size: 1.5rem;
-    color: #1a5fb4;
+  font-size: 1.5rem;
+  color: var(--accent-color);
 }
+/**********************/
 
+/* Link styles */
 a {
-    color: #1a5fb4;
+  color: var(--accent-color);
 }
 
+/* Tagline styles */
 .tagline {
-    color: #555;
-    font-size: 1rem;
+  color: #555;
+  font-size: 1rem;
 }
 
+/* Section styles */
 section {
-    background-color: white;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    margin-bottom: 1rem;
-    padding: 1rem 1.5rem;
+  background-color: white;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  padding: 1rem 1.5rem;
+}
+
+/* Table styles */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--border-color);
+  text-align: left;
 }
 
 .table-header {
-    background-color: #03030367;
-    text-align: center;
+  background-color: var(--border-color);
 }
 
-.table-body {
-    background-color: #f0f0f0;
+/* even - Picks every second row, which gives striped rows without extra classes. */
+tbody tr:nth-child(even) {
+  background-color: #f5f5f5;
+}
+/***********************/
+
+/* Navigation styles */
+nav ul {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+/***********************/
+
+/* Make form elements take full width and add some spacing and borders */
+input,
+select,
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+/* Style checkboxes to have a consistent appearance */
+input[type="checkbox"] {
+  width: auto;
+  margin-right: 8px;
+  margin-bottom: 0;
+}
+
+/* Style the submit button */
+button {
+  background-color: var(--accent-color);
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+/* Change button color on hover */
+button:hover {
+  background-color: #004c99;
+}
+
+/* Add focus styles for accessibility */
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 2px;
+}
+/* Smaller screens */
+@media (max-width: 600px) {
+  body {
+    padding: 0.5rem;
+  }
+
+  section {
+    padding: 1rem;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+  }
+
+  th,
+  td {
+    padding: 0.4rem 0.5rem;
+    font-size: 0.9rem;
+  }
 }
