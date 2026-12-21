@@ -4,4 +4,42 @@ body {
   max-width: 800px;
   margin: 0 auto;
   padding: 1rem;
+  color: #222;
+  background-color: #fafafa;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 0.25rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+    color: #1a5fb4;
+}
+
+a {
+    color: #1a5fb4;
+}
+
+.tagline {
+    color: #555;
+    font-size: 1rem;
+}
+
+section {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    padding: 1rem 1.5rem;
+}
+
+.table-header {
+    background-color: #03030367;
+    text-align: center;
+}
+
+.table-body {
+    background-color: #f0f0f0;
 }
