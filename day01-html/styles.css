@@ -1,7 +1,9 @@
 /* Define CSS variables for accent color and border color */
 :root {
   --accent-color: #1a5fb4;
+  --accent-color-hover: #004c99;
   --border-color: #ddd;
+  --border-color-hover: #aaa;
 }
 
 /* Global styles */
@@ -16,6 +18,14 @@ body {
 }
 
 /* Header styles */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
 h1 {
   font-size: 2rem;
   margin-bottom: 0.25rem;
@@ -119,7 +129,7 @@ button {
 
 /* Change button color on hover */
 button:hover {
-  background-color: #004c99;
+  background-color: var(--accent-color-hover);
 }
 
 /* Add focus styles for accessibility */
@@ -150,3 +160,27 @@ button:focus-visible {
     font-size: 0.9rem;
   }
 }
+
+/* Adding Project section styles */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.project-card {
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 1rem;
+  background-color: #fafafa;
+  transition: border-color 0.2s;
+}
+
+.project-card:hover {
+  border-color: var(--border-color-hover);
+}
+
+.project-card h3 {
+  margin-top: 0;
+}
+/********************************/
