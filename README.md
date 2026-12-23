@@ -4,5 +4,5 @@ Learning modern full stack development (TypeScript, React, Python, FastAPI, Post
 
 ## Progress
 - [x] Portfolio page (HTML, CSS, responsive layout): `portfolio-page/`
-- [ ] CSS rebuild exercise
+- [x] CSS rebuild exercise
 - [ ] JavaScript basics
