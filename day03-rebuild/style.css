@@ -1,0 +1,189 @@
+/* Basic CSS reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Global Variables */
+:root {
+  --surface: #f9fafb;
+  --text: #00050c;
+  --brand: #094637;
+  --brand-hover: #054132;
+}
+
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background-color: var(--surface);
+  padding: 3rem 1rem;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Section Header */
+.pricing-header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 3.5rem;
+}
+
+.pricing-header h1 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 0.75rem;
+}
+
+.pricing-header p {
+  color: var(--text);
+  font-size: 0.875rem;
+}
+/*********************************/
+
+/* 3-Column Grid Layout */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+/* Individual Card Styling */
+.pricing-card {
+  background-color: #0e000007;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.tier-badge {
+  display: inline-block;
+  font-size: 0.875rem;
+  color: var(--surface);
+  background-color: var(--brand);
+  padding: 0.25rem 0.75rem;
+  border-radius: 400px;
+}
+
+.price {
+  font-size: 1.75rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.tier-subtitle {
+  font-size: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+/*********************************/
+
+/* Feature List & Custom Checkmarks */
+.feature-list {
+  list-style: none;
+  margin-bottom: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.feature-list li {
+  font-size: 0.9rem;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.feature-list li::before {
+  content: "✓";
+  color: var(--text);
+  background-color: var(--surface);
+  border-radius: 999px;
+  padding: 0.1rem 0.1rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+/*********************************/
+
+/* Buttons style (1st & 3rd cards) */
+.btn {
+  margin-top: auto;
+  margin-bottom: 1rem;
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 0.75rem 1.25rem;
+  border-radius: 999px;
+  color: var(--surface);
+  background-color: var(--brand);
+  transition: background-color 0.2s;
+}
+
+.btn:hover {
+  background-color: var(--brand-hover);
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 2px;
+}
+
+/*
+.btn-outline {
+  color: #111827;
+  border: 1px solid #d1d5db;
+  background-color: #ffffff;
+}
+
+.btn-outline:hover {
+  background-color: #f3f4f6;
+} */
+/*********************************/
+
+/* Highlighted Middle Card (.featured) */
+.pricing-card.featured {
+  background-color: #0e000044;
+  color: var(--text);
+  border-color: #111827;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15);
+}
+
+.pricing-card.featured .tier-badge {
+  background-color: #374151;
+  color: var(--surface);
+}
+
+.pricing-card.featured .tier-subtitle,
+.pricing-card.featured .feature-list li {
+  color: var(--text);
+}
+
+.pricing-card.featured .feature-list li::before {
+  color: var(--text);
+}
+
+.pricing-card.featured .btn {
+  background-color: var(--brand);
+  color: var(--surface);
+  border: none;
+}
+/*********************************/
