@@ -187,3 +187,36 @@ main {
   border: none;
 }
 /*********************************/
+
+/* Billing for Monthly and Yearly toggle button style */
+.billing-toggle {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 24px 0;
+}
+
+.billing-toggle button {
+  padding: 8px 20px;
+  border-radius: 999px;
+  border: 1px solid var(--surface);
+  background-color: var(--surface);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.billing-toggle button.active {
+  background-color: var(--brand);
+  color: var(--surface);
+  border-color: var(--brand);
+}
+
+.billing-toggle button:hover {
+  border-color: var(--brand);
+}
+
+.billing-toggle button:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 2px;
+}
+/*********************************************/

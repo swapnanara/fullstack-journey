@@ -1,79 +1,90 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Simple Pricing Rebuild</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <main>
-    <section class="pricing-section" aria-labelledby="pricing-heading">
-      <header class="pricing-header">
-        <h1 id="pricing-heading">Simple Pricing That Scales With Your Team</h1>
-        <p>Start free, upgrade when you're ready. No hidden fees, no surprises</p>
-      </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Pricing Rebuild</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section class="pricing-section" aria-labelledby="pricing-heading">
+        <header class="pricing-header">
+          <h1 id="pricing-heading">
+            Simple Pricing That Scales With Your Team
+          </h1>
+          <p>
+            Start free, upgrade when you're ready. No hidden fees, no surprises
+          </p>
+        </header>
+        <!-- Toggle Buttons -->
+        <div class="billing-toggle">
+          <button type="button" class="active" data-cycle="monthly">
+            Monthly
+          </button>
+          <button type="button" data-cycle="yearly">Yearly</button>
+        </div>
+        <div class="pricing-grid">
+          <!-- Card 1: Starter Plan -->
+          <article class="pricing-card">
+            <div class="card-top">
+              <span class="tier-badge">Starter Plan</span>
+              <p class="price" data-plan="starter">Free</p>
+              <p class="tier-subtitle">Most Popular</p>
+            </div>
 
-      <div class="pricing-grid">
-        <!-- Card 1: Starter Plan -->
-        <article class="pricing-card">
-          <div class="card-top">
-            <span class="tier-badge">Starter Plan</span>
-            <p class="price">Free</p>
-            <p class="tier-subtitle">Most Popular</p>
-          </div>
+            <ul class="feature-list">
+              <li>Up to 5 team members</li>
+              <li>Active Projects</li>
+              <li>5GB storage</li>
+              <li>Basic integrations</li>
+              <li>Email support</li>
+            </ul>
 
-          <ul class="feature-list">
-            <li>Up to 5 team members</li>
-            <li>Active Projects</li>
-            <li>5GB storage</li>
-            <li>Basic integrations</li>
-            <li>Email support</li>
-          </ul>
+            <a href="#" class="btn">Start Free Now</a>
+          </article>
 
-          <a href="#" class="btn">Start Free Now</a>
-        </article>
+          <!-- Card 2: Professional Plan (Featured) -->
+          <article class="pricing-card featured">
+            <div class="card-top">
+              <span class="tier-badge">Professional Plan</span>
+              <p class="price" data-plan="professional">$12/M</p>
+              <p class="tier-subtitle">Best Value</p>
+            </div>
 
-        <!-- Card 2: Professional Plan (Featured) -->
-        <article class="pricing-card featured">
-          <div class="card-top">
-            <span class="tier-badge">Professional Plan</span>
-            <p class="price">$12/M</p>
-            <p class="tier-subtitle">Best Value</p>
-          </div>
+            <ul class="feature-list">
+              <li>Up to 10 team members</li>
+              <li>Active Projects</li>
+              <li>10GB storage</li>
+              <li>Basic integrations</li>
+              <li>Email support</li>
+              <li>Team support</li>
+            </ul>
 
-          <ul class="feature-list">
-            <li>Up to 10 team members</li>
-            <li>Active Projects</li>
-            <li>10GB storage</li>
-            <li>Basic integrations</li>
-            <li>Email support</li>
-            <li>Team support</li>
-          </ul>
+            <a href="#" class="btn">Start Free Now</a>
+          </article>
 
-          <a href="#" class="btn">Start Free Now</a>
-        </article>
+          <!-- Card 3: Enterprise Plan -->
+          <article class="pricing-card">
+            <div class="card-top">
+              <span class="tier-badge">Enterprise Plan</span>
+              <p class="price" data-plan="enterprise">$99/M</p>
+              <p class="tier-subtitle">For large teams and custom needs</p>
+            </div>
 
-        <!-- Card 3: Enterprise Plan -->
-        <article class="pricing-card">
-          <div class="card-top">
-            <span class="tier-badge">Enterprise Plan</span>
-            <p class="price">Custom</p>
-            <p class="tier-subtitle">Contact sales</p>
-          </div>
+            <ul class="feature-list">
+              <li>Unlimited team members</li>
+              <li>Unlimited active Projects</li>
+              <li>1TB cloud storage</li>
+              <li>Custom integrations & API</li>
+              <li>24/7 dedicated support</li>
+            </ul>
 
-          <ul class="feature-list">
-            <li>Up to 5 team members</li>
-            <li>Active Projects</li>
-            <li>5GB storage</li>
-            <li>Basic integrations</li>
-            <li>Email support</li>
-          </ul>
-
-          <a href="#" class="btn">Start Free Now</a>
-        </article>
-      </div>
-    </section>
-  </main>
-</body>
+            <a href="#" class="btn">Start Free Now</a>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
 </html>
